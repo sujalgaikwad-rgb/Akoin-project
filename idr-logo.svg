@@ -1,0 +1,16 @@
+<svg width="350" height="200" xmlns="http://www.w3.org/2000/svg">
+
+<rect x="60" y="40" width="60" height="60" fill="#FF6A00"/>
+<rect x="120" y="40" width="60" height="60" fill="#111111"/>
+<rect x="90" y="90" width="60" height="60" fill="#FF6A00"/>
+
+<text x="20" y="170"
+font-size="20"
+font-family="Arial"
+fill="#111111">
+
+Institute of Digital Risk
+
+</text>
+
+</svg>
